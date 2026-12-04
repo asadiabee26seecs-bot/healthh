@@ -1,0 +1,301 @@
+patient_id,patient_name,gender,age,blood_group,city,department,diagnosis,doctor,admission_type,admission_date,discharge_date,length_of_stay_days,room_type,insurance,total_bill_pkr,discharge_status
+P0001,Ahmed Malik,Male,68,B-,Islamabad,Neurology,Stroke,Dr. Z. Abbasi,Elective,2026-07-03,2026-07-11,8,General Ward,State Insurance,328100.0,Referred
+P0002,Hamza Khan,Male,46,AB+,Islamabad,Cardiology,Heart Failure,Dr. A. Rehman,Referral,2026-08-14,2026-08-20,6,Semi-Private,Private Insurance,283900.0,Left Against Advice
+P0003,Fatima Malik,Female,89,A-,Karachi,Orthopedics,Fracture,Dr. T. Mehmood,Referral,2026-08-19,2026-08-22,3,Semi-Private,Corporate,137700.0,Referred
+P0004,Nida Hussain,Female,76,B+,Faisalabad,Neurology,Migraine,Dr. I. Chaudhry,Referral,2025-09-12,2025-09-17,5,Private,Corporate,318000.0,Deceased
+P0005,Ayesha Sheikh,Female,27,AB-,Peshawar,Oncology,Breast Cancer,Dr. A. Waheed,Referral,2026-03-05,2026-03-14,9,Private,Private Insurance,766800.0,Left Against Advice
+P0006,Ayesha Hussain,Female,26,A-,Islamabad,Oncology,Leukemia,Dr. S. Kiani,Referral,2026-05-01,2026-05-11,10,ICU,Private Insurance,861000.0,Deceased
+P0007,Imran Ali,Male,77,O+,Rawalpindi,Neurology,Migraine,Dr. Z. Abbasi,Elective,2026-09-18,2026-09-24,6,ICU,None,259100.0,Referred
+P0008,Amna Hussain,Female,33,O-,Faisalabad,Gynecology,C-Section,Dr. H. Bukhari,Emergency,2026-03-02,2026-03-05,3,General Ward,State Insurance,93500.0,Deceased
+P0009,Hamza Ali,Male,80,O-,Karachi,General Medicine,Infection,Dr. M. Saeed,Emergency,2025-09-27,2025-09-30,3,General Ward,Corporate,104500.0,Deceased
+P0010,Sana Malik,Female,69,AB+,Islamabad,Emergency,Burn Injury,Dr. O. Gillani,Emergency,2026-05-09,2026-05-11,2,ICU,State Insurance,52000.0,Left Against Advice
+P0011,Hamza Ali,Male,18,A+,Islamabad,Cardiology,Heart Failure,Dr. S. Nadeem,Emergency,2026-07-04,2026-07-10,6,Private,Private Insurance,313600.0,Referred
+P0012,Omar Javed,Male,80,O+,Islamabad,Orthopedics,Arthritis,Dr. T. Mehmood,Referral,2026-05-11,2026-05-15,4,Private,Private Insurance,165300.0,Deceased
+P0013,Kamran Raza,Male,3,O+,Faisalabad,Pediatrics,Pneumonia,Dr. N. Hashmi,Referral,2025-05-31,2025-06-02,2,Private,State Insurance,44600.0,Recovered
+P0014,Bilal Qureshi,Male,42,B-,Karachi,Neurology,Neuropathy,Dr. Z. Abbasi,Referral,2025-08-21,2025-08-22,1,General Ward,None,61200.0,Referred
+P0015,Iqra Raza,Female,42,O-,Lahore,Gynecology,Normal Delivery,Dr. H. Bukhari,Emergency,2026-04-03,2026-04-06,3,Semi-Private,Corporate,96400.0,Recovered
+P0016,Imran Butt,Male,79,A-,Peshawar,Oncology,Leukemia,Dr. A. Waheed,Elective,2025-03-28,2025-03-31,3,Semi-Private,Corporate,267400.0,Recovered
+P0017,Sana Tariq,Female,77,B+,Islamabad,Orthopedics,Arthritis,Dr. F. Anwar,Referral,2025-03-28,2025-03-31,3,Semi-Private,Corporate,136200.0,Recovered
+P0018,Ahmed Tariq,Male,0,A-,Karachi,Pediatrics,Gastroenteritis,Dr. N. Hashmi,Emergency,2026-10-28,2026-10-30,2,Semi-Private,None,41800.0,Recovered
+P0019,Amna Qureshi,Female,51,AB-,Faisalabad,General Medicine,Infection,Dr. M. Saeed,Referral,2025-05-15,2025-05-21,6,Semi-Private,State Insurance,173800.0,Recovered
+P0020,Usman Ali,Male,18,AB-,Karachi,Oncology,Leukemia,Dr. A. Waheed,Referral,2025-05-25,2025-06-03,9,General Ward,Private Insurance,761900.0,Left Against Advice
+P0021,Ahmed Siddiqui,Male,89,AB-,Karachi,Oncology,Breast Cancer,Dr. A. Waheed,Elective,2025-07-15,2025-07-22,7,Private,State Insurance,595700.0,Referred
+P0022,Hassan Sheikh,Male,84,AB-,Rawalpindi,Oncology,Lung Cancer,Dr. A. Waheed,Elective,2025-07-27,2025-08-09,13,ICU,Private Insurance,767600.0,Recovered
+P0023,Hassan Malik,Male,45,O-,Rawalpindi,Emergency,Poisoning,Dr. O. Gillani,Elective,2025-06-08,2025-06-11,3,Semi-Private,None,93500.0,Referred
+P0024,Zain Sheikh,Male,2,O-,Peshawar,Pediatrics,Gastroenteritis,Dr. N. Hashmi,Elective,2026-02-18,2026-02-20,2,General Ward,Private Insurance,35700.0,Left Against Advice
+P0025,Sana Raza,Female,20,A-,Islamabad,Oncology,Breast Cancer,Dr. A. Waheed,Emergency,2026-06-14,2026-06-19,5,Private,Private Insurance,288300.0,Recovered
+P0026,Maria Qureshi,Female,33,AB-,Faisalabad,Gynecology,C-Section,Dr. H. Bukhari,Elective,2025-06-02,2025-06-03,1,General Ward,State Insurance,36900.0,Recovered
+P0027,Ayesha Hussain,Female,40,O+,Islamabad,Gynecology,C-Section,Dr. H. Bukhari,Elective,2025-03-27,2025-03-29,2,ICU,Private Insurance,82100.0,Recovered
+P0028,Hassan Khan,Male,38,B-,Lahore,General Medicine,Dengue,Dr. K. Aslam,Elective,2025-07-05,2025-07-08,3,ICU,State Insurance,75100.0,Recovered
+P0029,Sara Tariq,Female,20,AB-,Rawalpindi,Gynecology,C-Section,Dr. H. Bukhari,Referral,2026-06-02,2026-06-04,2,ICU,Corporate,78900.0,Referred
+P0030,Nida Siddiqui,Female,27,B+,Peshawar,Gynecology,C-Section,Dr. H. Bukhari,Emergency,2026-10-14,2026-10-16,2,General Ward,None,82300.0,Recovered
+P0031,Ali Butt,Male,25,O+,Karachi,Emergency,Burn Injury,Dr. B. Rauf,Emergency,2026-01-26,2026-01-28,2,ICU,State Insurance,53700.0,Referred
+P0032,Nida Sheikh,Female,64,B-,Islamabad,Cardiology,Myocardial Infarction,Dr. A. Rehman,Elective,2025-11-28,2025-11-30,2,Semi-Private,None,90100.0,Recovered
+P0033,Hina Siddiqui,Female,82,A-,Rawalpindi,Oncology,Lung Cancer,Dr. A. Waheed,Elective,2026-06-01,2026-06-09,8,General Ward,Private Insurance,550200.0,Recovered
+P0034,Imran Tariq,Male,67,B+,Lahore,Orthopedics,Arthritis,Dr. T. Mehmood,Referral,2026-05-22,2026-05-25,3,ICU,State Insurance,153400.0,Left Against Advice
+P0035,Ahmed Khan,Male,28,AB+,Peshawar,Cardiology,Hypertension,Dr. A. Rehman,Referral,2025-05-17,2025-05-18,1,Semi-Private,Corporate,43100.0,Referred
+P0036,Ali Tariq,Male,85,O+,Islamabad,Orthopedics,Ligament Injury,Dr. T. Mehmood,Referral,2026-05-01,2026-05-02,1,Semi-Private,State Insurance,47300.0,Referred
+P0037,Zainab Butt,Female,27,B-,Islamabad,Oncology,Leukemia,Dr. A. Waheed,Elective,2025-10-22,2025-10-30,8,Private,Private Insurance,656700.0,Recovered
+P0038,Zainab Hussain,Female,25,A-,Faisalabad,Cardiology,Heart Failure,Dr. S. Nadeem,Elective,2026-11-20,2026-11-22,2,Private,Corporate,97200.0,Recovered
+P0039,Zainab Khan,Female,28,AB-,Lahore,General Medicine,Hepatitis,Dr. K. Aslam,Emergency,2025-10-24,2025-10-25,1,General Ward,None,23000.0,Left Against Advice
+P0040,Iqra Butt,Female,24,O+,Islamabad,Gynecology,Pregnancy Complication,Dr. L. Farid,Emergency,2026-06-05,2026-06-08,3,ICU,Corporate,108800.0,Recovered
+P0041,Sana Hussain,Female,75,A-,Lahore,Cardiology,Hypertension,Dr. S. Nadeem,Elective,2025-05-25,2025-05-28,3,ICU,None,184100.0,Recovered
+P0042,Nida Malik,Female,50,AB+,Karachi,Cardiology,Hypertension,Dr. S. Nadeem,Elective,2026-02-07,2026-02-12,5,Private,None,217900.0,Recovered
+P0043,Maria Qureshi,Female,27,AB+,Islamabad,Gynecology,Pregnancy Complication,Dr. L. Farid,Referral,2026-06-08,2026-06-10,2,Semi-Private,None,58100.0,Deceased
+P0044,Maria Javed,Female,35,B+,Rawalpindi,Emergency,Acute Pain,Dr. B. Rauf,Elective,2025-02-20,2025-02-23,3,Private,Private Insurance,85800.0,Deceased
+P0045,Hina Hussain,Female,40,B+,Faisalabad,Gynecology,Normal Delivery,Dr. H. Bukhari,Emergency,2026-05-10,2026-05-11,1,ICU,State Insurance,37500.0,Recovered
+P0046,Amna Siddiqui,Female,35,A-,Rawalpindi,Oncology,Lung Cancer,Dr. A. Waheed,Elective,2025-09-07,2025-09-13,6,Semi-Private,Private Insurance,401100.0,Left Against Advice
+P0047,Zain Qureshi,Male,70,A+,Peshawar,General Medicine,Dengue,Dr. M. Saeed,Emergency,2026-06-21,2026-06-25,4,Semi-Private,None,100100.0,Recovered
+P0048,Sana Hussain,Female,75,B+,Islamabad,Emergency,Acute Pain,Dr. B. Rauf,Referral,2025-01-23,2025-01-25,2,ICU,None,50600.0,Left Against Advice
+P0049,Ayesha Siddiqui,Female,49,A-,Faisalabad,Oncology,Leukemia,Dr. S. Kiani,Emergency,2025-06-08,2025-06-20,12,General Ward,None,1066300.0,Recovered
+P0050,Maria Sheikh,Female,34,AB+,Faisalabad,Cardiology,Hypertension,Dr. A. Rehman,Emergency,2026-10-14,2026-10-23,9,Private,State Insurance,418300.0,Recovered
+P0051,Hassan Javed,Male,86,B-,Peshawar,Cardiology,Heart Failure,Dr. A. Rehman,Emergency,2025-10-13,2025-10-20,7,ICU,Private Insurance,262500.0,Recovered
+P0052,Maria Siddiqui,Female,28,AB+,Lahore,Oncology,Breast Cancer,Dr. S. Kiani,Emergency,2026-11-15,2026-11-21,6,Private,Corporate,427300.0,Referred
+P0053,Kamran Malik,Male,55,B-,Rawalpindi,General Medicine,Hepatitis,Dr. K. Aslam,Elective,2025-07-30,2025-08-01,2,Private,None,71300.0,Referred
+P0054,Zain Butt,Male,7,B+,Peshawar,Pediatrics,Pneumonia,Dr. R. Zaidi,Emergency,2025-02-27,2025-03-02,3,Semi-Private,Corporate,54900.0,Recovered
+P0055,Nida Tariq,Female,7,O-,Rawalpindi,Pediatrics,Gastroenteritis,Dr. N. Hashmi,Emergency,2025-04-26,2025-05-01,5,Private,Corporate,143400.0,Recovered
+P0056,Ahmed Malik,Male,31,A-,Lahore,Oncology,Lung Cancer,Dr. A. Waheed,Referral,2025-10-14,2025-10-21,7,Semi-Private,Corporate,496800.0,Recovered
+P0057,Omar Siddiqui,Male,24,O-,Lahore,Emergency,Acute Pain,Dr. O. Gillani,Referral,2026-01-17,2026-01-18,1,ICU,State Insurance,38600.0,Referred
+P0058,Zainab Malik,Female,22,O+,Rawalpindi,Cardiology,Hypertension,Dr. S. Nadeem,Elective,2025-03-05,2025-03-09,4,Private,Private Insurance,247400.0,Left Against Advice
+P0059,Maria Hussain,Female,58,A-,Islamabad,Cardiology,Heart Failure,Dr. A. Rehman,Elective,2025-01-04,2025-01-08,4,ICU,Corporate,229300.0,Referred
+P0060,Usman Khan,Male,81,B+,Karachi,Oncology,Breast Cancer,Dr. S. Kiani,Elective,2025-11-07,2025-11-10,3,ICU,Private Insurance,266800.0,Left Against Advice
+P0061,Usman Siddiqui,Male,68,O-,Rawalpindi,Orthopedics,Back Pain,Dr. T. Mehmood,Emergency,2026-02-22,2026-02-26,4,Private,None,140600.0,Referred
+P0062,Hina Ali,Female,40,AB-,Karachi,Oncology,Leukemia,Dr. A. Waheed,Referral,2026-03-03,2026-03-11,8,General Ward,Private Insurance,546700.0,Left Against Advice
+P0063,Maria Siddiqui,Female,28,B+,Lahore,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Elective,2026-03-26,2026-03-29,3,General Ward,Corporate,99900.0,Recovered
+P0064,Ahmed Malik,Male,77,AB-,Rawalpindi,General Medicine,Hepatitis,Dr. M. Saeed,Emergency,2025-01-05,2025-01-10,5,Private,State Insurance,113300.0,Recovered
+P0065,Kamran Ali,Male,65,A+,Islamabad,General Medicine,Infection,Dr. M. Saeed,Emergency,2026-04-05,2026-04-06,1,General Ward,Private Insurance,26100.0,Recovered
+P0066,Iqra Tariq,Female,22,B-,Islamabad,General Medicine,Dengue,Dr. M. Saeed,Referral,2026-10-30,2026-11-01,2,Private,State Insurance,61000.0,Recovered
+P0067,Kamran Javed,Male,81,B+,Faisalabad,General Medicine,Infection,Dr. K. Aslam,Referral,2025-03-06,2025-03-07,1,Semi-Private,Corporate,31600.0,Referred
+P0068,Sara Hussain,Female,33,O-,Peshawar,Gynecology,C-Section,Dr. H. Bukhari,Elective,2026-08-04,2026-08-08,4,Semi-Private,Corporate,173200.0,Recovered
+P0069,Sana Malik,Female,38,AB-,Rawalpindi,Cardiology,Heart Failure,Dr. A. Rehman,Emergency,2025-04-03,2025-04-04,1,Semi-Private,Corporate,38400.0,Left Against Advice
+P0070,Imran Hussain,Male,36,B+,Islamabad,Neurology,Stroke,Dr. Z. Abbasi,Elective,2025-06-15,2025-06-23,8,Semi-Private,Private Insurance,336400.0,Recovered
+P0071,Iqra Butt,Female,24,B+,Faisalabad,Oncology,Breast Cancer,Dr. S. Kiani,Referral,2026-02-02,2026-02-14,12,Semi-Private,Corporate,764200.0,Recovered
+P0072,Fatima Qureshi,Female,84,A-,Rawalpindi,Cardiology,Heart Failure,Dr. A. Rehman,Emergency,2026-01-03,2026-01-09,6,General Ward,Private Insurance,235100.0,Left Against Advice
+P0073,Maria Iqbal,Female,71,AB-,Karachi,Oncology,Lung Cancer,Dr. A. Waheed,Emergency,2025-09-13,2025-09-16,3,General Ward,Corporate,226600.0,Referred
+P0074,Zain Malik,Male,78,B+,Lahore,Oncology,Lung Cancer,Dr. S. Kiani,Emergency,2025-03-10,2025-03-20,10,ICU,None,577100.0,Recovered
+P0075,Ayesha Khan,Female,83,B+,Islamabad,Orthopedics,Fracture,Dr. T. Mehmood,Emergency,2026-06-01,2026-06-06,5,Semi-Private,Corporate,184800.0,Recovered
+P0076,Hamza Hussain,Male,62,O-,Karachi,General Medicine,Dengue,Dr. M. Saeed,Emergency,2025-06-12,2025-06-14,2,Private,Corporate,48100.0,Recovered
+P0077,Sara Siddiqui,Female,65,O+,Faisalabad,General Medicine,Dengue,Dr. M. Saeed,Emergency,2025-07-06,2025-07-08,2,Private,None,65600.0,Recovered
+P0078,Amna Iqbal,Female,89,A-,Lahore,Neurology,Neuropathy,Dr. Z. Abbasi,Elective,2026-12-07,2026-12-14,7,ICU,Private Insurance,385200.0,Recovered
+P0079,Bilal Ali,Male,74,O+,Lahore,Neurology,Epilepsy,Dr. I. Chaudhry,Referral,2026-09-23,2026-09-28,5,General Ward,State Insurance,213500.0,Left Against Advice
+P0080,Nida Khan,Female,83,AB-,Rawalpindi,Emergency,Trauma,Dr. O. Gillani,Emergency,2025-05-16,2025-05-17,1,General Ward,Private Insurance,29500.0,Left Against Advice
+P0081,Hamza Hussain,Male,70,AB-,Rawalpindi,Neurology,Migraine,Dr. I. Chaudhry,Emergency,2026-08-27,2026-09-03,7,Semi-Private,Corporate,288100.0,Deceased
+P0082,Maria Khan,Female,6,O-,Karachi,Pediatrics,Fever,Dr. N. Hashmi,Emergency,2025-02-27,2025-03-02,3,Semi-Private,None,54500.0,Left Against Advice
+P0083,Hina Ali,Female,41,B-,Rawalpindi,Cardiology,Arrhythmia,Dr. A. Rehman,Referral,2025-03-01,2025-03-06,5,ICU,State Insurance,248700.0,Recovered
+P0084,Zainab Tariq,Female,43,A+,Peshawar,Gynecology,C-Section,Dr. L. Farid,Emergency,2026-07-06,2026-07-08,2,ICU,State Insurance,65500.0,Recovered
+P0085,Sara Malik,Female,40,O+,Faisalabad,Gynecology,Normal Delivery,Dr. L. Farid,Referral,2025-12-10,2025-12-15,5,ICU,Private Insurance,171000.0,Recovered
+P0086,Hassan Siddiqui,Male,39,B+,Faisalabad,Orthopedics,Ligament Injury,Dr. T. Mehmood,Elective,2025-07-27,2025-07-28,1,Private,State Insurance,39100.0,Deceased
+P0087,Sara Khan,Female,85,O+,Rawalpindi,Oncology,Lung Cancer,Dr. A. Waheed,Referral,2026-03-24,2026-04-03,10,Semi-Private,State Insurance,573800.0,Recovered
+P0088,Usman Tariq,Male,62,A+,Islamabad,Orthopedics,Arthritis,Dr. T. Mehmood,Referral,2025-01-30,2025-02-02,3,General Ward,None,95700.0,Left Against Advice
+P0089,Ali Tariq,Male,86,A-,Islamabad,Neurology,Stroke,Dr. I. Chaudhry,Referral,2026-01-29,2026-02-05,7,Private,Corporate,288900.0,Recovered
+P0090,Nida Qureshi,Female,58,A+,Lahore,General Medicine,Dengue,Dr. M. Saeed,Emergency,2025-09-25,2025-09-29,4,Private,Private Insurance,131200.0,Left Against Advice
+P0091,Sana Khan,Female,21,AB-,Faisalabad,Oncology,Breast Cancer,Dr. A. Waheed,Referral,2026-03-23,2026-03-29,6,General Ward,Private Insurance,378900.0,Recovered
+P0092,Sara Raza,Female,24,A-,Peshawar,General Medicine,Typhoid,Dr. M. Saeed,Referral,2026-05-18,2026-05-21,3,Private,Private Insurance,89500.0,Recovered
+P0093,Hina Javed,Female,42,A-,Peshawar,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Referral,2025-06-19,2025-06-23,4,Private,Private Insurance,120000.0,Referred
+P0094,Nida Siddiqui,Female,21,O+,Peshawar,Orthopedics,Arthritis,Dr. F. Anwar,Referral,2025-11-07,2025-11-12,5,Semi-Private,Corporate,166500.0,Left Against Advice
+P0095,Amna Ali,Female,59,B+,Peshawar,Cardiology,Arrhythmia,Dr. S. Nadeem,Referral,2026-04-07,2026-04-10,3,Semi-Private,State Insurance,135100.0,Deceased
+P0096,Hassan Tariq,Male,52,B+,Faisalabad,General Medicine,Typhoid,Dr. K. Aslam,Referral,2026-09-25,2026-09-26,1,Private,Private Insurance,23300.0,Recovered
+P0097,Fatima Butt,Female,31,B+,Lahore,General Medicine,Dengue,Dr. M. Saeed,Elective,2025-04-15,2025-04-19,4,Semi-Private,None,123000.0,Recovered
+P0098,Zainab Khan,Female,32,AB+,Peshawar,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Referral,2025-01-13,2025-01-16,3,Private,Corporate,85400.0,Recovered
+P0099,Zain Tariq,Male,49,B-,Faisalabad,Emergency,Burn Injury,Dr. O. Gillani,Referral,2026-08-11,2026-08-12,1,General Ward,Corporate,31800.0,Recovered
+P0100,Sana Tariq,Female,49,B+,Lahore,Orthopedics,Back Pain,Dr. F. Anwar,Elective,2026-10-07,2026-10-09,2,General Ward,Corporate,84400.0,Deceased
+P0101,Sara Qureshi,Female,12,O+,Karachi,Pediatrics,Gastroenteritis,Dr. R. Zaidi,Referral,2026-05-17,2026-05-20,3,Semi-Private,Private Insurance,56800.0,Left Against Advice
+P0102,Kamran Khan,Male,78,O-,Karachi,Oncology,Lung Cancer,Dr. S. Kiani,Referral,2026-10-17,2026-10-24,7,ICU,State Insurance,683100.0,Recovered
+P0103,Ahmed Hussain,Male,63,A-,Peshawar,Emergency,Acute Pain,Dr. B. Rauf,Referral,2025-10-08,2025-10-09,1,Private,None,28000.0,Deceased
+P0104,Omar Siddiqui,Male,68,B+,Islamabad,Emergency,Burn Injury,Dr. B. Rauf,Referral,2025-06-18,2025-06-20,2,Semi-Private,State Insurance,60700.0,Deceased
+P0105,Amna Butt,Female,55,B-,Lahore,Emergency,Acute Pain,Dr. B. Rauf,Elective,2025-05-09,2025-05-11,2,Semi-Private,Corporate,48100.0,Deceased
+P0106,Maria Raza,Female,27,AB-,Peshawar,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Referral,2026-05-07,2026-05-08,1,Private,State Insurance,47500.0,Referred
+P0107,Imran Ali,Male,90,A+,Faisalabad,Cardiology,Hypertension,Dr. A. Rehman,Emergency,2026-06-28,2026-07-04,6,Private,Private Insurance,314500.0,Left Against Advice
+P0108,Omar Raza,Male,2,B-,Peshawar,Pediatrics,Gastroenteritis,Dr. R. Zaidi,Referral,2025-06-06,2025-06-07,1,Private,State Insurance,24100.0,Recovered
+P0109,Amna Malik,Female,32,AB-,Peshawar,Orthopedics,Fracture,Dr. F. Anwar,Elective,2025-09-28,2025-09-29,1,Semi-Private,Corporate,36000.0,Recovered
+P0110,Omar Tariq,Male,59,AB-,Faisalabad,Cardiology,Myocardial Infarction,Dr. S. Nadeem,Elective,2026-07-31,2026-08-06,6,ICU,Corporate,378000.0,Deceased
+P0111,Ahmed Khan,Male,64,O-,Islamabad,Orthopedics,Back Pain,Dr. F. Anwar,Emergency,2026-09-17,2026-09-23,6,General Ward,State Insurance,280600.0,Deceased
+P0112,Nida Raza,Female,1,B-,Lahore,Pediatrics,Fever,Dr. N. Hashmi,Elective,2026-05-01,2026-05-04,3,Private,None,85500.0,Recovered
+P0113,Nida Sheikh,Female,69,B-,Faisalabad,Neurology,Neuropathy,Dr. I. Chaudhry,Elective,2025-10-06,2025-10-13,7,Semi-Private,Private Insurance,412600.0,Recovered
+P0114,Kamran Qureshi,Male,69,A+,Peshawar,Orthopedics,Ligament Injury,Dr. T. Mehmood,Emergency,2026-07-13,2026-07-15,2,General Ward,State Insurance,98300.0,Referred
+P0115,Iqra Butt,Female,36,AB-,Faisalabad,Cardiology,Heart Failure,Dr. A. Rehman,Referral,2025-03-26,2025-03-31,5,Semi-Private,None,236900.0,Recovered
+P0116,Maria Sheikh,Female,35,O+,Rawalpindi,Cardiology,Arrhythmia,Dr. A. Rehman,Elective,2025-09-22,2025-09-29,7,General Ward,Corporate,359000.0,Left Against Advice
+P0117,Amna Khan,Female,90,AB+,Peshawar,Cardiology,Hypertension,Dr. A. Rehman,Referral,2025-05-02,2025-05-07,5,ICU,State Insurance,244200.0,Referred
+P0118,Bilal Ali,Male,78,A+,Peshawar,Orthopedics,Fracture,Dr. T. Mehmood,Referral,2026-10-04,2026-10-06,2,General Ward,None,70800.0,Recovered
+P0119,Maria Tariq,Female,0,B+,Islamabad,Pediatrics,Asthma,Dr. R. Zaidi,Referral,2026-08-06,2026-08-09,3,General Ward,Private Insurance,77700.0,Deceased
+P0120,Sara Tariq,Female,50,A+,Islamabad,Oncology,Breast Cancer,Dr. A. Waheed,Elective,2025-02-02,2025-02-15,13,Private,Private Insurance,1126300.0,Recovered
+P0121,Imran Iqbal,Male,58,A-,Lahore,Oncology,Leukemia,Dr. A. Waheed,Referral,2026-03-26,2026-04-01,6,ICU,Corporate,433200.0,Referred
+P0122,Maria Khan,Female,29,O-,Karachi,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Emergency,2026-09-29,2026-10-02,3,Private,Corporate,145500.0,Recovered
+P0123,Iqra Siddiqui,Female,66,O+,Lahore,Emergency,Acute Pain,Dr. O. Gillani,Referral,2026-04-08,2026-04-09,1,General Ward,Private Insurance,39000.0,Left Against Advice
+P0124,Amna Butt,Female,12,O-,Karachi,Pediatrics,Pneumonia,Dr. N. Hashmi,Elective,2026-05-27,2026-05-30,3,Semi-Private,State Insurance,65100.0,Recovered
+P0125,Maria Iqbal,Female,44,A-,Karachi,Emergency,Poisoning,Dr. O. Gillani,Emergency,2025-01-10,2025-01-12,2,ICU,Private Insurance,79900.0,Left Against Advice
+P0126,Iqra Siddiqui,Female,82,B-,Rawalpindi,Neurology,Stroke,Dr. I. Chaudhry,Referral,2025-07-13,2025-07-16,3,Private,Private Insurance,165100.0,Recovered
+P0127,Ahmed Javed,Male,49,AB-,Islamabad,Emergency,Burn Injury,Dr. B. Rauf,Referral,2026-01-19,2026-01-21,2,General Ward,Private Insurance,58100.0,Left Against Advice
+P0128,Bilal Iqbal,Male,22,B-,Lahore,Cardiology,Myocardial Infarction,Dr. S. Nadeem,Emergency,2026-05-13,2026-05-16,3,ICU,State Insurance,128600.0,Recovered
+P0129,Zain Malik,Male,41,AB-,Peshawar,Neurology,Stroke,Dr. Z. Abbasi,Emergency,2025-01-29,2025-02-06,8,General Ward,Private Insurance,380600.0,Recovered
+P0130,Zainab Ali,Female,41,B-,Faisalabad,Orthopedics,Arthritis,Dr. T. Mehmood,Emergency,2026-01-15,2026-01-19,4,Private,Private Insurance,127000.0,Left Against Advice
+P0131,Kamran Tariq,Male,51,A-,Rawalpindi,Cardiology,Myocardial Infarction,Dr. A. Rehman,Emergency,2026-10-25,2026-10-30,5,Private,Corporate,282300.0,Recovered
+P0132,Maria Qureshi,Female,65,O-,Peshawar,Oncology,Lung Cancer,Dr. A. Waheed,Elective,2025-05-08,2025-05-12,4,Semi-Private,State Insurance,377600.0,Recovered
+P0133,Usman Siddiqui,Male,22,B+,Peshawar,Oncology,Breast Cancer,Dr. S. Kiani,Emergency,2025-03-21,2025-04-03,13,General Ward,Corporate,1258900.0,Recovered
+P0134,Nida Ali,Female,32,B-,Faisalabad,General Medicine,Diabetes,Dr. K. Aslam,Referral,2025-12-06,2025-12-08,2,ICU,State Insurance,55300.0,Recovered
+P0135,Hina Ali,Female,33,O-,Rawalpindi,Gynecology,C-Section,Dr. L. Farid,Emergency,2025-01-27,2025-01-29,2,Private,Corporate,93900.0,Recovered
+P0136,Bilal Sheikh,Male,10,O+,Islamabad,Pediatrics,Asthma,Dr. R. Zaidi,Elective,2026-05-04,2026-05-09,5,ICU,Private Insurance,153900.0,Recovered
+P0137,Sana Ali,Female,55,B+,Faisalabad,Orthopedics,Fracture,Dr. F. Anwar,Referral,2025-02-28,2025-03-06,6,Private,State Insurance,243000.0,Left Against Advice
+P0138,Sana Khan,Female,31,B-,Lahore,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Emergency,2026-02-23,2026-02-24,1,Semi-Private,State Insurance,42900.0,Recovered
+P0139,Hassan Ali,Male,81,B-,Karachi,Orthopedics,Ligament Injury,Dr. T. Mehmood,Emergency,2025-07-30,2025-08-04,5,General Ward,Corporate,247900.0,Recovered
+P0140,Zainab Malik,Female,54,AB+,Peshawar,Neurology,Migraine,Dr. Z. Abbasi,Emergency,2025-01-16,2025-01-24,8,Semi-Private,Private Insurance,315600.0,Deceased
+P0141,Kamran Javed,Male,63,B-,Lahore,Neurology,Neuropathy,Dr. I. Chaudhry,Elective,2026-06-13,2026-06-21,8,General Ward,Corporate,410100.0,Recovered
+P0142,Ali Siddiqui,Male,3,B+,Rawalpindi,Pediatrics,Pneumonia,Dr. N. Hashmi,Elective,2026-09-26,2026-09-29,3,General Ward,None,56600.0,Deceased
+P0143,Iqra Butt,Female,20,AB-,Islamabad,General Medicine,Dengue,Dr. K. Aslam,Referral,2026-08-14,2026-08-16,2,Semi-Private,None,50100.0,Referred
+P0144,Ayesha Malik,Female,32,B+,Karachi,Oncology,Leukemia,Dr. A. Waheed,Emergency,2026-02-20,2026-02-28,8,Semi-Private,Corporate,698900.0,Recovered
+P0145,Iqra Iqbal,Female,71,A+,Lahore,Cardiology,Myocardial Infarction,Dr. S. Nadeem,Emergency,2026-06-23,2026-07-03,10,Private,Corporate,587600.0,Left Against Advice
+P0146,Sara Raza,Female,89,B+,Faisalabad,Neurology,Epilepsy,Dr. I. Chaudhry,Elective,2026-06-14,2026-06-21,7,General Ward,Private Insurance,290800.0,Recovered
+P0147,Hina Sheikh,Female,73,AB+,Peshawar,Orthopedics,Fracture,Dr. T. Mehmood,Emergency,2026-11-17,2026-11-21,4,Private,Private Insurance,178900.0,Recovered
+P0148,Amna Khan,Female,33,B-,Islamabad,Orthopedics,Ligament Injury,Dr. T. Mehmood,Elective,2026-03-21,2026-03-25,4,Private,State Insurance,132600.0,Left Against Advice
+P0149,Iqra Sheikh,Female,34,O+,Peshawar,Gynecology,Pregnancy Complication,Dr. L. Farid,Elective,2025-06-01,2025-06-02,1,Semi-Private,None,43500.0,Recovered
+P0150,Bilal Sheikh,Male,67,AB-,Karachi,Oncology,Lung Cancer,Dr. S. Kiani,Elective,2026-01-11,2026-01-20,9,Private,None,595600.0,Recovered
+P0151,Sara Raza,Female,68,O-,Peshawar,General Medicine,Dengue,Dr. M. Saeed,Emergency,2025-06-16,2025-06-20,4,Private,None,131400.0,Recovered
+P0152,Sara Sheikh,Female,74,AB-,Lahore,Orthopedics,Fracture,Dr. T. Mehmood,Referral,2026-02-02,2026-02-05,3,Semi-Private,Corporate,114300.0,Recovered
+P0153,Hamza Hussain,Male,9,AB-,Lahore,Pediatrics,Gastroenteritis,Dr. N. Hashmi,Emergency,2026-06-15,2026-06-19,4,General Ward,Corporate,110800.0,Left Against Advice
+P0154,Iqra Ali,Female,68,O+,Karachi,Orthopedics,Fracture,Dr. F. Anwar,Elective,2026-03-04,2026-03-09,5,ICU,Private Insurance,234400.0,Recovered
+P0155,Amna Iqbal,Female,85,AB-,Peshawar,Neurology,Neuropathy,Dr. Z. Abbasi,Emergency,2026-01-29,2026-02-03,5,Private,State Insurance,254700.0,Referred
+P0156,Imran Iqbal,Male,60,O-,Rawalpindi,General Medicine,Hepatitis,Dr. K. Aslam,Emergency,2025-09-06,2025-09-09,3,General Ward,Private Insurance,88800.0,Referred
+P0157,Iqra Qureshi,Female,37,AB+,Peshawar,Gynecology,C-Section,Dr. L. Farid,Emergency,2026-06-14,2026-06-17,3,Private,Corporate,143700.0,Deceased
+P0158,Zain Raza,Male,30,AB+,Faisalabad,Orthopedics,Arthritis,Dr. T. Mehmood,Elective,2026-05-28,2026-05-29,1,ICU,Corporate,40400.0,Left Against Advice
+P0159,Imran Raza,Male,39,B+,Islamabad,Neurology,Epilepsy,Dr. Z. Abbasi,Referral,2026-01-11,2026-01-21,10,ICU,State Insurance,534900.0,Left Against Advice
+P0160,Usman Khan,Male,70,A-,Lahore,General Medicine,Infection,Dr. K. Aslam,Referral,2026-10-08,2026-10-11,3,ICU,None,99300.0,Recovered
+P0161,Ayesha Iqbal,Female,68,AB-,Karachi,Cardiology,Myocardial Infarction,Dr. A. Rehman,Referral,2025-01-16,2025-01-20,4,Semi-Private,Corporate,209000.0,Recovered
+P0162,Ali Malik,Male,0,AB-,Peshawar,Pediatrics,Fever,Dr. R. Zaidi,Referral,2025-06-24,2025-06-26,2,General Ward,Private Insurance,39000.0,Recovered
+P0163,Sara Hussain,Female,39,A-,Lahore,Neurology,Migraine,Dr. Z. Abbasi,Referral,2026-10-06,2026-10-16,10,ICU,None,399700.0,Referred
+P0164,Iqra Siddiqui,Female,24,B-,Islamabad,Cardiology,Heart Failure,Dr. A. Rehman,Elective,2025-09-13,2025-09-20,7,General Ward,Corporate,309400.0,Left Against Advice
+P0165,Hina Butt,Female,22,AB+,Lahore,Gynecology,C-Section,Dr. L. Farid,Emergency,2026-02-04,2026-02-06,2,Semi-Private,None,63300.0,Recovered
+P0166,Hassan Qureshi,Male,18,O-,Islamabad,Emergency,Poisoning,Dr. B. Rauf,Elective,2026-07-30,2026-07-31,1,ICU,None,41300.0,Referred
+P0167,Bilal Javed,Male,67,O+,Faisalabad,Neurology,Stroke,Dr. Z. Abbasi,Emergency,2025-10-18,2025-10-22,4,Semi-Private,State Insurance,164300.0,Recovered
+P0168,Hina Ali,Female,7,O-,Rawalpindi,Pediatrics,Fever,Dr. N. Hashmi,Referral,2026-01-12,2026-01-16,4,Semi-Private,Private Insurance,120600.0,Left Against Advice
+P0169,Usman Tariq,Male,75,O-,Karachi,General Medicine,Typhoid,Dr. M. Saeed,Referral,2025-09-25,2025-09-27,2,Semi-Private,State Insurance,68800.0,Recovered
+P0170,Sara Butt,Female,67,B+,Lahore,Orthopedics,Fracture,Dr. F. Anwar,Referral,2026-08-05,2026-08-08,3,General Ward,State Insurance,144300.0,Recovered
+P0171,Ali Sheikh,Male,31,B-,Islamabad,Neurology,Epilepsy,Dr. I. Chaudhry,Emergency,2026-01-06,2026-01-13,7,Private,State Insurance,433500.0,Referred
+P0172,Zainab Butt,Female,32,B+,Lahore,Gynecology,Normal Delivery,Dr. H. Bukhari,Elective,2026-10-06,2026-10-07,1,Private,Corporate,28500.0,Deceased
+P0173,Imran Butt,Male,69,B-,Faisalabad,Oncology,Leukemia,Dr. A. Waheed,Elective,2025-04-11,2025-04-19,8,General Ward,State Insurance,592700.0,Recovered
+P0174,Sara Sheikh,Female,11,B+,Karachi,Pediatrics,Gastroenteritis,Dr. N. Hashmi,Referral,2025-11-15,2025-11-18,3,Private,Corporate,79300.0,Left Against Advice
+P0175,Hassan Khan,Male,32,B-,Faisalabad,Neurology,Stroke,Dr. I. Chaudhry,Elective,2026-08-23,2026-08-28,5,Semi-Private,Private Insurance,299900.0,Recovered
+P0176,Maria Sheikh,Female,46,O-,Peshawar,Emergency,Acute Pain,Dr. B. Rauf,Referral,2025-04-03,2025-04-04,1,ICU,None,36200.0,Recovered
+P0177,Bilal Khan,Male,80,B+,Karachi,Emergency,Burn Injury,Dr. O. Gillani,Referral,2026-12-21,2026-12-23,2,Private,State Insurance,82700.0,Recovered
+P0178,Ayesha Siddiqui,Female,70,O+,Rawalpindi,Neurology,Migraine,Dr. Z. Abbasi,Referral,2026-10-14,2026-10-17,3,ICU,State Insurance,176200.0,Recovered
+P0179,Hassan Ali,Male,62,A-,Karachi,Oncology,Lung Cancer,Dr. A. Waheed,Referral,2025-05-26,2025-05-31,5,Semi-Private,Corporate,456300.0,Referred
+P0180,Ahmed Raza,Male,55,B-,Islamabad,General Medicine,Diabetes,Dr. M. Saeed,Elective,2026-05-14,2026-05-17,3,Semi-Private,None,95200.0,Referred
+P0181,Omar Javed,Male,59,A-,Islamabad,Orthopedics,Fracture,Dr. F. Anwar,Elective,2026-08-06,2026-08-09,3,General Ward,Private Insurance,158200.0,Left Against Advice
+P0182,Zainab Qureshi,Female,40,B-,Karachi,Gynecology,C-Section,Dr. H. Bukhari,Elective,2026-05-16,2026-05-19,3,General Ward,Private Insurance,123500.0,Deceased
+P0183,Fatima Tariq,Female,22,B+,Lahore,Gynecology,C-Section,Dr. H. Bukhari,Referral,2025-01-29,2025-02-02,4,Semi-Private,None,177900.0,Recovered
+P0184,Nida Raza,Female,41,O-,Rawalpindi,Neurology,Epilepsy,Dr. Z. Abbasi,Emergency,2025-08-24,2025-08-30,6,General Ward,None,248900.0,Deceased
+P0185,Omar Qureshi,Male,45,A-,Rawalpindi,Emergency,Burn Injury,Dr. O. Gillani,Emergency,2026-05-27,2026-05-28,1,ICU,Corporate,25600.0,Recovered
+P0186,Hina Tariq,Female,42,A+,Islamabad,Oncology,Leukemia,Dr. S. Kiani,Emergency,2026-01-17,2026-01-18,1,Private,None,83800.0,Left Against Advice
+P0187,Zainab Khan,Female,26,B+,Peshawar,Emergency,Poisoning,Dr. O. Gillani,Elective,2026-11-14,2026-11-16,2,Private,State Insurance,64900.0,Left Against Advice
+P0188,Amna Butt,Female,72,AB+,Karachi,Neurology,Stroke,Dr. I. Chaudhry,Referral,2025-06-08,2025-06-13,5,Private,Private Insurance,273400.0,Referred
+P0189,Maria Raza,Female,35,B-,Rawalpindi,Neurology,Neuropathy,Dr. I. Chaudhry,Emergency,2026-06-28,2026-07-04,6,Private,Corporate,292600.0,Recovered
+P0190,Ayesha Siddiqui,Female,51,B-,Karachi,Oncology,Leukemia,Dr. A. Waheed,Emergency,2025-07-04,2025-07-11,7,Private,None,447100.0,Deceased
+P0191,Amna Javed,Female,27,A-,Peshawar,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Elective,2025-08-20,2025-08-21,1,Semi-Private,None,41200.0,Deceased
+P0192,Amna Ali,Female,68,AB-,Islamabad,Orthopedics,Arthritis,Dr. F. Anwar,Referral,2025-07-16,2025-07-19,3,General Ward,Corporate,107400.0,Recovered
+P0193,Omar Hussain,Male,45,A-,Karachi,Cardiology,Heart Failure,Dr. A. Rehman,Referral,2025-05-04,2025-05-08,4,Private,State Insurance,183600.0,Recovered
+P0194,Hina Raza,Female,33,O-,Faisalabad,Cardiology,Arrhythmia,Dr. A. Rehman,Referral,2026-06-10,2026-06-12,2,Private,None,91200.0,Recovered
+P0195,Hassan Raza,Male,49,AB-,Islamabad,Orthopedics,Fracture,Dr. F. Anwar,Emergency,2025-07-17,2025-07-20,3,General Ward,Private Insurance,103900.0,Left Against Advice
+P0196,Iqra Hussain,Female,24,O+,Peshawar,Gynecology,Normal Delivery,Dr. H. Bukhari,Elective,2026-07-06,2026-07-08,2,Semi-Private,Corporate,77100.0,Recovered
+P0197,Hamza Butt,Male,41,B+,Faisalabad,Cardiology,Arrhythmia,Dr. S. Nadeem,Emergency,2026-11-27,2026-11-28,1,General Ward,Private Insurance,44900.0,Recovered
+P0198,Iqra Khan,Female,38,B+,Lahore,Gynecology,Pregnancy Complication,Dr. L. Farid,Elective,2025-08-05,2025-08-06,1,ICU,Corporate,47700.0,Recovered
+P0199,Nida Siddiqui,Female,79,A+,Faisalabad,Cardiology,Heart Failure,Dr. A. Rehman,Elective,2025-01-22,2025-01-27,5,ICU,Private Insurance,188600.0,Recovered
+P0200,Kamran Malik,Male,22,AB+,Faisalabad,Neurology,Stroke,Dr. Z. Abbasi,Elective,2025-07-24,2025-08-03,10,Semi-Private,State Insurance,580200.0,Recovered
+P0201,Hina Raza,Female,83,O-,Faisalabad,Neurology,Epilepsy,Dr. Z. Abbasi,Referral,2026-07-18,2026-07-23,5,Private,State Insurance,308500.0,Recovered
+P0202,Ahmed Butt,Male,3,AB+,Peshawar,Pediatrics,Fever,Dr. N. Hashmi,Emergency,2026-04-10,2026-04-11,1,General Ward,State Insurance,21600.0,Recovered
+P0203,Hina Iqbal,Female,22,O-,Peshawar,Gynecology,C-Section,Dr. L. Farid,Referral,2025-03-23,2025-03-25,2,General Ward,Corporate,69400.0,Recovered
+P0204,Sara Ali,Female,37,O+,Rawalpindi,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Emergency,2026-10-04,2026-10-06,2,General Ward,Corporate,74800.0,Left Against Advice
+P0205,Hina Tariq,Female,26,A-,Islamabad,Gynecology,Pregnancy Complication,Dr. L. Farid,Referral,2025-02-28,2025-03-04,4,Semi-Private,None,127800.0,Left Against Advice
+P0206,Hina Raza,Female,21,A+,Faisalabad,Cardiology,Arrhythmia,Dr. S. Nadeem,Referral,2025-12-01,2025-12-05,4,Private,State Insurance,150200.0,Referred
+P0207,Omar Iqbal,Male,60,A+,Islamabad,Cardiology,Myocardial Infarction,Dr. S. Nadeem,Emergency,2026-02-14,2026-02-18,4,ICU,Private Insurance,160900.0,Recovered
+P0208,Kamran Malik,Male,2,O-,Peshawar,Pediatrics,Asthma,Dr. R. Zaidi,Referral,2026-01-02,2026-01-06,4,Private,State Insurance,109500.0,Recovered
+P0209,Kamran Tariq,Male,57,O+,Rawalpindi,Oncology,Lung Cancer,Dr. A. Waheed,Referral,2026-04-10,2026-04-15,5,ICU,None,417600.0,Recovered
+P0210,Ali Khan,Male,6,B+,Islamabad,Pediatrics,Pneumonia,Dr. R. Zaidi,Referral,2026-10-02,2026-10-04,2,Semi-Private,Private Insurance,60000.0,Recovered
+P0211,Usman Sheikh,Male,11,AB-,Peshawar,Pediatrics,Gastroenteritis,Dr. N. Hashmi,Elective,2025-01-30,2025-01-31,1,ICU,State Insurance,21900.0,Recovered
+P0212,Zain Butt,Male,26,A+,Rawalpindi,Orthopedics,Back Pain,Dr. F. Anwar,Elective,2025-12-26,2026-01-01,6,Semi-Private,None,216900.0,Recovered
+P0213,Imran Siddiqui,Male,47,O+,Peshawar,Emergency,Burn Injury,Dr. O. Gillani,Elective,2025-11-30,2025-12-02,2,Private,State Insurance,77600.0,Recovered
+P0214,Zainab Siddiqui,Female,18,O-,Faisalabad,Orthopedics,Back Pain,Dr. T. Mehmood,Referral,2025-06-15,2025-06-16,1,General Ward,State Insurance,49800.0,Deceased
+P0215,Usman Qureshi,Male,74,A+,Islamabad,Neurology,Migraine,Dr. I. Chaudhry,Emergency,2025-05-24,2025-06-01,8,Private,State Insurance,423000.0,Recovered
+P0216,Zain Malik,Male,77,O-,Faisalabad,Orthopedics,Back Pain,Dr. F. Anwar,Emergency,2026-03-01,2026-03-04,3,Semi-Private,State Insurance,145400.0,Deceased
+P0217,Kamran Iqbal,Male,35,A+,Islamabad,Cardiology,Myocardial Infarction,Dr. A. Rehman,Emergency,2025-08-26,2025-08-28,2,General Ward,Corporate,124400.0,Left Against Advice
+P0218,Bilal Butt,Male,40,B+,Faisalabad,Emergency,Trauma,Dr. B. Rauf,Elective,2026-07-08,2026-07-09,1,General Ward,Private Insurance,41500.0,Recovered
+P0219,Sara Hussain,Female,40,A+,Peshawar,Orthopedics,Ligament Injury,Dr. F. Anwar,Emergency,2025-10-03,2025-10-07,4,Private,None,181200.0,Left Against Advice
+P0220,Sana Tariq,Female,42,AB+,Peshawar,Gynecology,C-Section,Dr. L. Farid,Elective,2025-10-03,2025-10-06,3,Semi-Private,Corporate,131900.0,Referred
+P0221,Hamza Sheikh,Male,3,B-,Rawalpindi,Pediatrics,Pneumonia,Dr. R. Zaidi,Referral,2025-09-18,2025-09-20,2,General Ward,None,45900.0,Left Against Advice
+P0222,Nida Javed,Female,88,A+,Peshawar,Neurology,Neuropathy,Dr. Z. Abbasi,Referral,2026-08-15,2026-08-17,2,ICU,State Insurance,124300.0,Deceased
+P0223,Sana Sheikh,Female,26,O-,Islamabad,Emergency,Burn Injury,Dr. B. Rauf,Elective,2025-09-30,2025-10-01,1,ICU,Private Insurance,33400.0,Referred
+P0224,Kamran Raza,Male,26,B-,Karachi,General Medicine,Typhoid,Dr. M. Saeed,Emergency,2026-06-21,2026-06-23,2,Semi-Private,State Insurance,67200.0,Referred
+P0225,Zain Raza,Male,5,O+,Peshawar,Pediatrics,Pneumonia,Dr. N. Hashmi,Elective,2026-03-15,2026-03-18,3,Private,Corporate,79000.0,Recovered
+P0226,Ayesha Javed,Female,75,AB-,Faisalabad,Emergency,Burn Injury,Dr. O. Gillani,Emergency,2026-10-12,2026-10-14,2,Semi-Private,Private Insurance,65600.0,Deceased
+P0227,Nida Qureshi,Female,84,O+,Islamabad,General Medicine,Infection,Dr. K. Aslam,Elective,2025-09-16,2025-09-21,5,Private,Private Insurance,123900.0,Recovered
+P0228,Omar Malik,Male,85,B+,Peshawar,Oncology,Lung Cancer,Dr. S. Kiani,Emergency,2025-07-26,2025-08-03,8,ICU,Corporate,571400.0,Deceased
+P0229,Iqra Hussain,Female,33,B+,Karachi,Gynecology,Normal Delivery,Dr. L. Farid,Emergency,2025-12-27,2025-12-30,3,Semi-Private,Private Insurance,138200.0,Recovered
+P0230,Amna Qureshi,Female,68,A+,Islamabad,Oncology,Leukemia,Dr. S. Kiani,Elective,2026-05-24,2026-06-07,14,ICU,Corporate,1369000.0,Recovered
+P0231,Zainab Ali,Female,68,B-,Faisalabad,Orthopedics,Arthritis,Dr. F. Anwar,Referral,2026-06-09,2026-06-13,4,General Ward,Private Insurance,172100.0,Referred
+P0232,Bilal Malik,Male,29,A+,Islamabad,Oncology,Lung Cancer,Dr. A. Waheed,Emergency,2026-08-08,2026-08-15,7,ICU,None,634300.0,Recovered
+P0233,Amna Tariq,Female,25,AB+,Islamabad,Neurology,Migraine,Dr. Z. Abbasi,Elective,2026-03-04,2026-03-10,6,Semi-Private,None,262600.0,Left Against Advice
+P0234,Nida Qureshi,Female,22,O+,Karachi,Gynecology,C-Section,Dr. L. Farid,Referral,2025-09-19,2025-09-21,2,General Ward,Private Insurance,68800.0,Referred
+P0235,Hina Ali,Female,57,AB-,Faisalabad,Emergency,Acute Pain,Dr. O. Gillani,Elective,2025-02-23,2025-02-25,2,Private,State Insurance,64400.0,Deceased
+P0236,Amna Malik,Female,19,O-,Islamabad,Cardiology,Myocardial Infarction,Dr. A. Rehman,Elective,2026-02-23,2026-03-02,7,Private,State Insurance,386300.0,Left Against Advice
+P0237,Hina Siddiqui,Female,74,A-,Islamabad,Oncology,Breast Cancer,Dr. A. Waheed,Referral,2025-03-01,2025-03-11,10,ICU,State Insurance,566000.0,Deceased
+P0238,Maria Siddiqui,Female,3,B+,Rawalpindi,Pediatrics,Gastroenteritis,Dr. R. Zaidi,Elective,2026-07-02,2026-07-07,5,General Ward,State Insurance,139800.0,Recovered
+P0239,Omar Butt,Male,50,B+,Islamabad,Emergency,Burn Injury,Dr. B. Rauf,Elective,2026-03-11,2026-03-13,2,Semi-Private,Private Insurance,73400.0,Deceased
+P0240,Nida Sheikh,Female,4,B+,Faisalabad,Pediatrics,Gastroenteritis,Dr. N. Hashmi,Emergency,2025-08-08,2025-08-11,3,Private,Corporate,59000.0,Recovered
+P0241,Omar Ali,Male,43,A-,Islamabad,General Medicine,Dengue,Dr. K. Aslam,Referral,2025-07-08,2025-07-09,1,Semi-Private,None,25300.0,Recovered
+P0242,Hina Javed,Female,29,O+,Karachi,Cardiology,Hypertension,Dr. A. Rehman,Emergency,2025-10-14,2025-10-20,6,ICU,Private Insurance,340400.0,Recovered
+P0243,Iqra Malik,Female,38,O+,Islamabad,Gynecology,Normal Delivery,Dr. L. Farid,Elective,2025-01-02,2025-01-03,1,ICU,Corporate,33200.0,Deceased
+P0244,Hassan Malik,Male,32,AB-,Islamabad,Neurology,Stroke,Dr. I. Chaudhry,Referral,2026-07-27,2026-08-06,10,ICU,Corporate,394300.0,Recovered
+P0245,Sana Iqbal,Female,34,B+,Lahore,Orthopedics,Arthritis,Dr. T. Mehmood,Elective,2025-12-28,2026-01-03,6,General Ward,Corporate,223900.0,Recovered
+P0246,Ali Ali,Male,48,O+,Karachi,Orthopedics,Fracture,Dr. F. Anwar,Elective,2026-05-24,2026-05-29,5,Semi-Private,State Insurance,216800.0,Recovered
+P0247,Maria Qureshi,Female,26,B-,Faisalabad,Gynecology,Pregnancy Complication,Dr. H. Bukhari,Emergency,2026-07-23,2026-07-26,3,General Ward,None,143400.0,Referred
+P0248,Usman Ali,Male,29,A+,Peshawar,General Medicine,Hepatitis,Dr. K. Aslam,Elective,2025-09-28,2025-10-02,4,General Ward,None,124600.0,Recovered
+P0249,Ahmed Siddiqui,Male,83,A+,Rawalpindi,General Medicine,Infection,Dr. K. Aslam,Elective,2025-03-16,2025-03-17,1,Private,None,33400.0,Referred
+P0250,Zain Qureshi,Male,5,A-,Rawalpindi,Pediatrics,Gastroenteritis,Dr. R. Zaidi,Emergency,2025-02-03,2025-02-04,1,Private,State Insurance,20300.0,Recovered
+P0251,Omar Khan,Male,18,A-,Karachi,Neurology,Stroke,Dr. I. Chaudhry,Referral,2026-05-25,2026-05-28,3,General Ward,Private Insurance,183200.0,Recovered
+P0252,Omar Ali,Male,81,O+,Islamabad,Neurology,Neuropathy,Dr. I. Chaudhry,Elective,2025-09-23,2025-09-28,5,ICU,Private Insurance,299700.0,Left Against Advice
+P0253,Bilal Siddiqui,Male,50,AB-,Karachi,Orthopedics,Fracture,Dr. F. Anwar,Referral,2025-07-22,2025-07-24,2,ICU,Private Insurance,98500.0,Referred
+P0254,Hamza Qureshi,Male,61,A+,Lahore,Orthopedics,Back Pain,Dr. T. Mehmood,Emergency,2025-11-09,2025-11-11,2,ICU,Corporate,79500.0,Recovered
+P0255,Kamran Siddiqui,Male,60,A+,Lahore,Oncology,Lung Cancer,Dr. A. Waheed,Elective,2025-03-27,2025-03-31,4,Semi-Private,Corporate,292500.0,Left Against Advice
+P0256,Ahmed Qureshi,Male,45,AB+,Lahore,General Medicine,Dengue,Dr. K. Aslam,Elective,2025-07-08,2025-07-14,6,Semi-Private,State Insurance,157700.0,Left Against Advice
+P0257,Nida Sheikh,Female,81,B+,Peshawar,Emergency,Trauma,Dr. O. Gillani,Emergency,2026-09-14,2026-09-16,2,General Ward,State Insurance,64400.0,Deceased
+P0258,Ayesha Sheikh,Female,41,AB+,Rawalpindi,Gynecology,C-Section,Dr. L. Farid,Emergency,2026-06-11,2026-06-16,5,Private,Corporate,168000.0,Recovered
+P0259,Amna Butt,Female,66,O-,Faisalabad,Neurology,Stroke,Dr. I. Chaudhry,Referral,2025-03-03,2025-03-11,8,General Ward,Corporate,410400.0,Left Against Advice
+P0260,Nida Javed,Female,0,A+,Lahore,Pediatrics,Gastroenteritis,Dr. R. Zaidi,Referral,2025-05-21,2025-05-23,2,General Ward,Corporate,39800.0,Left Against Advice
+P0261,Amna Khan,Female,29,A-,Faisalabad,Gynecology,Pregnancy Complication,Dr. L. Farid,Elective,2026-03-07,2026-03-08,1,Private,Private Insurance,34800.0,Left Against Advice
+P0262,Imran Ali,Male,86,A+,Rawalpindi,Oncology,Lung Cancer,Dr. A. Waheed,Referral,2025-07-25,2025-08-01,7,Private,None,564700.0,Referred
+P0263,Hassan Javed,Male,52,AB+,Islamabad,Neurology,Epilepsy,Dr. Z. Abbasi,Elective,2025-07-22,2025-07-24,2,Private,Corporate,122500.0,Referred
+P0264,Iqra Javed,Female,26,AB+,Faisalabad,Gynecology,Normal Delivery,Dr. L. Farid,Emergency,2026-05-29,2026-05-30,1,Semi-Private,Private Insurance,43900.0,Referred
+P0265,Zain Raza,Male,53,A-,Lahore,Emergency,Acute Pain,Dr. O. Gillani,Emergency,2026-02-10,2026-02-11,1,Private,Private Insurance,34800.0,Recovered
+P0266,Amna Malik,Female,22,AB+,Faisalabad,Gynecology,Normal Delivery,Dr. L. Farid,Emergency,2026-09-10,2026-09-12,2,Semi-Private,None,88500.0,Referred
+P0267,Zainab Raza,Female,68,B+,Karachi,Neurology,Neuropathy,Dr. Z. Abbasi,Emergency,2025-12-25,2026-01-02,8,Semi-Private,Private Insurance,464300.0,Referred
+P0268,Hamza Qureshi,Male,48,B-,Karachi,Orthopedics,Ligament Injury,Dr. T. Mehmood,Emergency,2026-02-18,2026-02-20,2,Semi-Private,State Insurance,83600.0,Recovered
+P0269,Fatima Butt,Female,54,A-,Karachi,Cardiology,Myocardial Infarction,Dr. A. Rehman,Emergency,2026-12-22,2026-12-23,1,Private,None,45700.0,Left Against Advice
+P0270,Amna Malik,Female,20,O-,Rawalpindi,Orthopedics,Fracture,Dr. F. Anwar,Referral,2025-05-05,2025-05-11,6,Semi-Private,Corporate,220000.0,Recovered
+P0271,Kamran Javed,Male,23,O-,Lahore,Oncology,Leukemia,Dr. A. Waheed,Emergency,2025-04-24,2025-04-29,5,Semi-Private,Private Insurance,456300.0,Left Against Advice
+P0272,Ahmed Sheikh,Male,40,AB+,Lahore,Cardiology,Hypertension,Dr. S. Nadeem,Referral,2025-10-02,2025-10-07,5,General Ward,None,234000.0,Left Against Advice
+P0273,Imran Sheikh,Male,25,AB-,Karachi,Emergency,Burn Injury,Dr. B. Rauf,Elective,2025-12-04,2025-12-05,1,ICU,State Insurance,30200.0,Recovered
+P0274,Maria Siddiqui,Female,39,A+,Peshawar,Orthopedics,Arthritis,Dr. T. Mehmood,Elective,2025-03-20,2025-03-22,2,Semi-Private,Private Insurance,94900.0,Recovered
+P0275,Bilal Qureshi,Male,63,O+,Karachi,Cardiology,Myocardial Infarction,Dr. A. Rehman,Referral,2025-01-14,2025-01-20,6,Private,Private Insurance,265500.0,Recovered
+P0276,Sara Tariq,Female,6,A-,Lahore,Pediatrics,Pneumonia,Dr. R. Zaidi,Elective,2026-04-11,2026-04-12,1,ICU,Corporate,30700.0,Recovered
+P0277,Ayesha Sheikh,Female,34,O-,Lahore,Neurology,Stroke,Dr. I. Chaudhry,Referral,2026-07-31,2026-08-05,5,Private,Corporate,303500.0,Deceased
+P0278,Usman Ali,Male,73,A-,Rawalpindi,Emergency,Acute Pain,Dr. O. Gillani,Emergency,2025-01-14,2025-01-16,2,General Ward,Corporate,76100.0,Recovered
+P0279,Iqra Sheikh,Female,61,B-,Islamabad,Orthopedics,Arthritis,Dr. T. Mehmood,Elective,2026-04-18,2026-04-19,1,ICU,None,32600.0,Recovered
+P0280,Iqra Iqbal,Female,76,AB-,Islamabad,General Medicine,Infection,Dr. K. Aslam,Elective,2026-10-14,2026-10-18,4,Semi-Private,Corporate,123900.0,Deceased
+P0281,Iqra Ali,Female,78,A-,Faisalabad,General Medicine,Typhoid,Dr. K. Aslam,Emergency,2025-05-02,2025-05-07,5,ICU,State Insurance,153400.0,Deceased
+P0282,Bilal Khan,Male,30,AB-,Islamabad,Cardiology,Arrhythmia,Dr. A. Rehman,Emergency,2025-02-08,2025-02-11,3,General Ward,Corporate,129300.0,Recovered
+P0283,Ali Tariq,Male,79,B+,Karachi,Oncology,Leukemia,Dr. S. Kiani,Emergency,2025-04-09,2025-04-19,10,ICU,None,590300.0,Recovered
+P0284,Kamran Iqbal,Male,24,AB-,Peshawar,Orthopedics,Fracture,Dr. T. Mehmood,Emergency,2025-10-25,2025-10-31,6,Semi-Private,Corporate,211000.0,Deceased
+P0285,Iqra Malik,Female,32,A-,Faisalabad,General Medicine,Typhoid,Dr. K. Aslam,Emergency,2026-07-14,2026-07-15,1,Private,Private Insurance,25500.0,Recovered
+P0286,Iqra Raza,Female,9,A+,Islamabad,Pediatrics,Pneumonia,Dr. R. Zaidi,Emergency,2025-07-16,2025-07-18,2,Semi-Private,Corporate,47200.0,Referred
+P0287,Ahmed Tariq,Male,20,AB+,Islamabad,General Medicine,Typhoid,Dr. M. Saeed,Elective,2025-02-01,2025-02-04,3,Private,State Insurance,74200.0,Recovered
+P0288,Zain Malik,Male,59,AB-,Rawalpindi,Neurology,Neuropathy,Dr. Z. Abbasi,Elective,2025-06-16,2025-06-20,4,Semi-Private,None,201100.0,Recovered
+P0289,Imran Raza,Male,87,O-,Islamabad,Neurology,Migraine,Dr. I. Chaudhry,Emergency,2025-01-02,2025-01-08,6,Private,Corporate,338700.0,Recovered
+P0290,Usman Siddiqui,Male,76,A+,Faisalabad,Orthopedics,Arthritis,Dr. F. Anwar,Referral,2026-06-28,2026-06-29,1,General Ward,State Insurance,35400.0,Recovered
+P0291,Ayesha Ali,Female,42,O+,Peshawar,Gynecology,Normal Delivery,Dr. L. Farid,Elective,2026-09-18,2026-09-19,1,General Ward,None,42500.0,Recovered
+P0292,Ayesha Iqbal,Female,40,AB+,Lahore,Gynecology,Normal Delivery,Dr. H. Bukhari,Referral,2025-03-11,2025-03-14,3,General Ward,None,88600.0,Recovered
+P0293,Omar Butt,Male,11,AB-,Rawalpindi,Pediatrics,Pneumonia,Dr. N. Hashmi,Elective,2026-06-07,2026-06-09,2,ICU,Corporate,53600.0,Recovered
+P0294,Imran Raza,Male,76,A+,Peshawar,Oncology,Breast Cancer,Dr. A. Waheed,Emergency,2025-07-30,2025-08-04,5,Private,Private Insurance,338300.0,Recovered
+P0295,Usman Butt,Male,29,B+,Islamabad,General Medicine,Typhoid,Dr. M. Saeed,Emergency,2026-11-09,2026-11-10,1,General Ward,Corporate,24800.0,Recovered
+P0296,Hassan Khan,Male,26,B+,Lahore,General Medicine,Dengue,Dr. K. Aslam,Emergency,2025-10-02,2025-10-04,2,Private,Private Insurance,53200.0,Recovered
+P0297,Hassan Qureshi,Male,39,B-,Peshawar,Orthopedics,Ligament Injury,Dr. T. Mehmood,Referral,2025-01-31,2025-02-04,4,ICU,Private Insurance,200900.0,Recovered
+P0298,Hina Hussain,Female,65,AB-,Peshawar,Orthopedics,Back Pain,Dr. T. Mehmood,Emergency,2025-01-31,2025-02-05,5,ICU,Corporate,162700.0,Recovered
+P0299,Hina Qureshi,Female,40,O+,Lahore,Oncology,Lung Cancer,Dr. S. Kiani,Emergency,2026-03-27,2026-04-05,9,Private,None,531000.0,Recovered
+P0300,Hamza Qureshi,Male,90,A+,Peshawar,Oncology,Leukemia,Dr. A. Waheed,Emergency,2025-04-23,2025-05-01,8,Semi-Private,Private Insurance,519400.0,Recovered
